@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Motion — Parallax Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero__bg layer" data-speed="0.2"></div>
+    <div class="hero__glow layer" data-speed="0.35"></div>
+    <div class="hero__grain"></div>
+
+    <nav class="nav">
+      <div class="brand">STUDIO FULL HD</div>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__content layer" data-speed="0.1">
+      <p class="hero__eyebrow">Creative Digital Studio</p>
+      <h1>Immersive Parallax<br />Visual Storytelling</h1>
+      <p class="hero__copy">
+        A full-screen, full-HD studio landing page with smooth depth motion,
+        cinematic gradients, and clean typography.
+      </p>
+      <a class="hero__cta" href="#work">Explore Projects</a>
+    </div>
+
+    <div class="hero__orb layer" data-speed="0.45"></div>
+  </header>
+
+  <main>
+    <section id="work" class="panel panel--dark parallax-block" data-parallax="0.18">
+      <div class="panel__inner">
+        <h2>Selected Work</h2>
+        <p>
+          Each frame is designed with cinematic pacing, motion depth,
+          and editorial polish to make your brand feel premium.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="panel panel--light parallax-block" data-parallax="0.12">
+      <div class="panel__inner">
+        <h2>Studio Services</h2>
+        <ul>
+          <li>Brand films & launch pages</li>
+          <li>Interactive campaign websites</li>
+          <li>Motion-led UI/UX direction</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="panel panel--accent parallax-block" data-parallax="0.16">
+      <div class="panel__inner">
+        <h2>Let’s build in full HD.</h2>
+        <p>hello@studiofullhd.com</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
